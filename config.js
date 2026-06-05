@@ -7,6 +7,6 @@
    this one device/browser).  Full guide: SYNC-SETUP.md
    ============================================================ */
 window.GOLDEN_CONFIG = {
-  SUPABASE_URL: "",       // e.g. "https://abcd1234.supabase.co"
-  SUPABASE_ANON_KEY: "",  // the long "anon public" key (safe to expose)
+  SUPABASE_URL: "https://sedisplgjrutopkfsdda.supabase.co",       // e.g. "https://abcd1234.supabase.co"
+  SUPABASE_ANON_KEY: "sb_publishable_1txRN4QP-i7fNlQA4pjIVQ_zQXZHWKM",  // the long "anon public" key (safe to expose)
 };
